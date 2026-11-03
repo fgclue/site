@@ -23,4 +23,4 @@ Gmail has this nice feature that lets you see all (most) email lists you are sub
 
 Some websites (I wish I could say most) have a little checkbox saying something along the lines of "Receive marketing emails and important notices from X" (Hint: They're never important).
 
-How about you just don't send me those, like ever? If I wanted to sign up your newsletter I would go and type my email in. I don't care about your newsletter because I'm signing up. I haven't even used your product ye
+How about you just don't send me those, like ever? If I wanted to sign up your newsletter I would go and type my email in. I don't care about your newsletter because I'm signing up. I haven't even used your product yet!
