@@ -8,7 +8,7 @@
 body {
     background-color: white;
     color: black;
-    font-family: 'Inter', 'SF Pro Text', 'Segoe UI', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'SF Pro Text', 'Segoe UI', sans-serif;
 }
 
 *::selection {
