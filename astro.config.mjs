@@ -3,11 +3,10 @@ import { defineConfig } from "astro/config";
 import tailwindcss from "@tailwindcss/vite";
 import sitemap from "@astrojs/sitemap";
 import mdx from '@astrojs/mdx';
-import netlify from "@astrojs/netlify";
 
 // https://astro.build/config
 export default defineConfig({
-  site: "https://fgclue.org", // will be changed when i stop being lazy
+  site: "https://fgclue.org",
 
   vite: {
     plugins: [tailwindcss()],
@@ -22,6 +21,5 @@ export default defineConfig({
   integrations: [
     sitemap(),
     mdx()
-  ],
-  adapter: netlify(),
+  ]
 });
