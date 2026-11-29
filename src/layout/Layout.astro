@@ -1,8 +1,10 @@
 ---
+import Navbar from "../components/nav/Navbar.astro";
+import Footer from "../components/Footer.astro";
 import Meta from "../components/Meta.astro";
 import "../main.css";
 
-import BiitleLogo from "../assets/logobl.png"
+import BiitleLogo from "../assets/logobl.png";
 
 const {
   title = "Clue",
@@ -10,37 +12,49 @@ const {
   metaTitle = "Clue",
   url = "https://fgclue.org",
   noindex = false,
-  css
+  css,
 } = Astro.props;
 ---
 
 <html lang="en" class="scroll-smooth pb-4" style={css}>
   <head>
-    <meta charset="UTF-8" /> 
+    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{title}</title>
-    <Meta title={title} description={description} metaTitle={metaTitle} url={url} />
-    {noindex && <meta name="robots" content="noindex">}
+    <Meta
+      title={title}
+      description={description}
+      metaTitle={metaTitle}
+      url={url}
+    />
+    {noindex && <meta name="robots" content="noindex" />}
     <link rel="sitemap" href="/sitemap-index.xml" />
     <link rel="shortcut icon" href={BiitleLogo.src} type="image/x-icon" />
     <script>
-      document.querySelectorAll('pre')
-        .forEach((element) => {
-          element.addEventListener('click', (event) => {
+      document.querySelectorAll("pre").forEach((element) => {
+        element.addEventListener("click", (event) => {
           if (event.detail === 3) {
             const selection = window.getSelection();
             const range = document.createRange();
             if (selection!!.rangeCount > 0) {
-            selection!!.removeAllRanges();
-          }
+              selection!!.removeAllRanges();
+            }
             range.selectNode(element);
-            selection!!.addRange(range)
+            selection!!.addRange(range);
           }
-        })
-      })
+        });
+      });
     </script>
   </head>
-  <body class="px-8 scroll-smooth flex flex-col justify-center items-center md:px-2">
-    <slot />
+  <body
+    class="px-8 scroll-smooth flex flex-col justify-center items-center md:px-2"
+  >
+    <Navbar />
+    <main class="w-screen px-8 md:w-2xl gap-4 flex flex-col md:px-2">
+        <div class="flex flex-col gap-8">
+          <slot />
+        </div>
+    </main>
+    <Footer />
   </body>
 </html>

@@ -1,0 +1,33 @@
+---
+import Logo from "../../components/Logo.astro";
+import Layout from "../../layout/Layout.astro";
+
+const dateOptions: object = {
+  year: "numeric",
+  month: "long",
+  day: "numeric",
+};
+const allPosts = Object.values(import.meta.glob("./**.mdx", { eager: true }));
+allPosts.sort(
+  (a: any, b: any) =>
+    Date.parse(b.frontmatter.date) - Date.parse(a.frontmatter.date),
+);
+---
+
+<Layout
+  title="Projects · Clue"
+  ,
+  description="Some small things"
+  ,
+  metaTitle="Projects - Clue"
+>
+  <Logo />
+  <div class="my-0 py-0">
+    <h1 class="text-2xl">Projects</h1>
+    <p>Some small things</p>
+  </div>
+  <div class="grid lg:grid-cols-3 gap-2">
+    WIP.
+  </div>
+
+</Layout>

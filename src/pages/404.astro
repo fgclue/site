@@ -1,10 +1,8 @@
 ---
 import { Image } from "astro:assets";
-import Footer from "../components/Footer.astro";
-import Navbar from "../components/nav/Navbar.astro";
 import Layout from "../layout/Layout.astro";
 
-import ErrorPicture from '../assets/404.png'
+import ErrorPicture from "../assets/404.png";
 ---
 
 <style>
@@ -18,11 +16,13 @@ import ErrorPicture from '../assets/404.png'
   }
 </style>
 <Layout>
-  <Navbar />
-  <main class="md:w-5xl gap-4 flex flex-col">
-    <a href="/">
-      <Image src={ErrorPicture} alt="There's supposed to be a 404 error here. Nonetheless, click to go back home" width=1423 height=1002 loading="eager" />
-    </a>
-  </main>
-  <Footer />
+  <a href="/">
+    <Image
+      src={ErrorPicture}
+      alt="There's supposed to be a 404 error here. Nonetheless, click to go back home"
+      width="1423"
+      height="1002"
+      loading="eager"
+    />
+  </a>
 </Layout>

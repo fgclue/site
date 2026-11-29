@@ -1,10 +1,7 @@
 ---
 import { Image } from "astro:assets";
-import Footer from "../../components/Footer.astro";
-import Navbar from "../../components/nav/Navbar.astro";
 import Layout from "../../layout/Layout.astro";
-
-import ClueLogo from "../../assets/logobl.png";
+import Logo from "../../components/Logo.astro";
 ---
 
 <Layout
@@ -12,85 +9,74 @@ import ClueLogo from "../../assets/logobl.png";
   description="Contact me using this page"
   metaTitle="Contact Clue"
 >
-  <Navbar />
-  <main class="w-screen px-8 md:w-2xl gap-4 flex flex-col md:px-2">
-    <div class="flex flex-col gap-8">
-      <div>
-        <Image
-          src={ClueLogo}
-          alt="Clue Logo. Pixelated mirrored lower case T with missing bottom pixel."
-          class="border-2 border-gray-300 aspect-square w-24 h-24"
-          loading="eager"
-          width="144"
-          height="144"
-        />
-      </div>
-      <div>
-        <h1 class="text-2xl">Contact</h1>
-        <p>
-          If you want to get in touch, please do so here. <br />
-          Please note that I am one person. Please try to keep your message short.
-        </p>
-        <form
-          method="POST"
-          class="flex flex-col mt-4"
-          action="/contact/tada"
-          data-netlify-recaptcha="true"
-          data-netlify="true"
-        >
-          <h2 class="text-lg">
-            Name <span class="text-gray-600">required</span>
-          </h2>
-          <input type="text" name="name" placeholder="Name" required />
-          <h2 class="text-lg">
-            E-mail <span class="text-gray-600">required</span>
-          </h2>
-          <input
-            type="email"
-            name="email"
-            placeholder="aliens@biitle.nl"
-            required
-          />
-          <h2 class="text-lg">
-            Subject <span class="text-gray-600">required</span>
-          </h2>
-          <input
-            type="text"
-            name="subject"
-            placeholder="Plans to destroy US-East-1"
-          />
-          <h2 class="text-lg">
-            Message <span class="text-gray-600">required</span>
-          </h2>
-          <textarea name="message" class="min-h-46" placeholder="Step 1: Break the DNS Service
+  <Logo />
+  <div class="my-0">
+    <h1 class="text-2xl">Contact</h1>
+    <p>
+      If you want to get in touch, please do so here. <br />
+      Please note that I am one person. Please try to keep your message short.
+    </p>
+    <form
+      method="POST"
+      class="flex flex-col mt-4"
+      action="/contact/tada"
+      data-netlify-recaptcha="true"
+      data-netlify="true"
+    >
+      <h2 class="text-lg">
+        Name <span class="text-gray-600">required</span>
+      </h2>
+      <input type="text" name="name" placeholder="Name" required />
+      <h2 class="text-lg">
+        E-mail <span class="text-gray-600">required</span>
+      </h2>
+      <input
+        type="email"
+        name="email"
+        placeholder="aliens@biitle.nl"
+        required
+      />
+      <h2 class="text-lg">
+        Subject <span class="text-gray-600">required</span>
+      </h2>
+      <input
+        type="text"
+        name="subject"
+        placeholder="Plans to destroy US-East-1"
+      />
+      <h2 class="text-lg">
+        Message <span class="text-gray-600">required</span>
+      </h2>
+      <textarea
+        name="message"
+        class="min-h-46"
+        placeholder="Step 1: Break the DNS Service
 Step 2: Enjoy the broken web
 Step 3: ???
 Step 4: Profit
 
 And then... we dominate the world!
-PS: xkcd.com/705" required></textarea>
-          <input
-            type="checkbox"
-            name="botcheck"
-            class="hidden"
-            style="display: none;"
-          />
+PS: xkcd.com/705"
+        required></textarea>
+      <input
+        type="checkbox"
+        name="botcheck"
+        class="hidden"
+        style="display: none;"
+      />
 
-          <div
-            class="flex flex-col justify-center border px-4 items-center py-2 bg-gray-100 border-gray-200 rounded-md mt-2 gap-2"
-          >
-            Please enjoy all CAPTCHAs equally.
-            <div data-netlify-recaptcha="true"></div>
-          </div>
-
-          <button
-            type="submit"
-            class="cursor-pointer bg-green-700 mx-8 py-2 rounded-md border border-green-800 text-white text-xl border-b-2 my-4"
-            >Submit</button
-          >
-        </form>
+      <div
+        class="flex flex-col justify-center border px-4 items-center py-2 bg-gray-100 border-gray-200 rounded-md mt-2 gap-2"
+      >
+        Please enjoy all CAPTCHAs equally.
+        <div data-netlify-recaptcha="true"></div>
       </div>
-    </div>
-  </main>
-  <Footer />
+
+      <button
+        type="submit"
+        class="cursor-pointer bg-green-700 mx-8 py-2 rounded-md border border-green-800 text-white text-xl border-b-2 my-4"
+        >Submit</button
+      >
+    </form>
+  </div>
 </Layout>
