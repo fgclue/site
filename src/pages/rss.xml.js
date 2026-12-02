@@ -12,7 +12,7 @@ export async function GET(context) {
       <language>en-us</language>
       <image>
         <url>${new URL(BiitleLogo.src, context.site)}</url>
-        <title>Your Blog Title</title>
+        <title>Clue's Blog</title>
         <link>${context.site}</link>
       </image>
     `,
