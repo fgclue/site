@@ -11,7 +11,7 @@ export async function GET(context) {
     customData: `
       <language>en-us</language>
       <image>
-        <url>${new URL(BiitleLogo.src, context.site)}</url>
+        <url>${new URL("favicon.ico", context.site)}</url>
         <title>Clue's Blog</title>
         <link>${context.site}</link>
       </image>
