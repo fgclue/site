@@ -1,17 +1,6 @@
 ---
 import Logo from "../../components/Logo.astro";
 import Layout from "../../layout/Layout.astro";
-
-const dateOptions: object = {
-  year: "numeric",
-  month: "long",
-  day: "numeric",
-};
-const allPosts = Object.values(import.meta.glob("./**.mdx", { eager: true }));
-allPosts.sort(
-  (a: any, b: any) =>
-    Date.parse(b.frontmatter.date) - Date.parse(a.frontmatter.date),
-);
 ---
 
 <Layout
