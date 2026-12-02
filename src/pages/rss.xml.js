@@ -5,7 +5,7 @@ export async function GET(context) {
   return rss({
     title: 'Clue\'s Blog',
     description: 'New posts every second',
-    site: context.site,
+    site: context.site, 
     url: context.site,
     items: await pagesGlobToRssItems(import.meta.glob('./blog/**/*.md')),
     customData: `
