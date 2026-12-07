@@ -1,7 +1,7 @@
 ---
 layout: ../../layout/Post.astro
 title: 'Resources for WearOS tiles and protolayout'
-date: 2026-06-07 12:53:09 -0300
+pubDate: 2026-06-07 12:53:09 -0300
 author: 'Clue'
 ---
 

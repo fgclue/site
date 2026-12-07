@@ -1,7 +1,7 @@
 ---
 layout: ../../layout/Post.astro
 title: 'Emails should be opt-in'
-date: 2026-11-02 10:57:00 -0300
+pubDate: 2026-11-02 10:57:00 -0300
 author: 'Clue'
 ---
 You know when you're trying out a new service, so you type in your email and password. Click Sign in, no "Don't send me email" checkbox required. You get your verification email, and that's it.

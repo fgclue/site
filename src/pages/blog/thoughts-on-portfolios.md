@@ -1,7 +1,7 @@
 ---
 layout: ../../layout/Post.astro
 title: 'Thoughts on Portfolios'
-date: 2026-02-08 23:43:52 -0300
+pubDate: 2026-02-08 23:43:52 -0300
 author: 'Clue'
 ---
 
