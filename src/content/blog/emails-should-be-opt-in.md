@@ -2,8 +2,8 @@
 layout: ../../layout/Post.astro
 title: 'Emails should be opt-in'
 pubDate: 2026-11-02 10:57:00 -0300
-author: 'Clue'
 ---
+
 You know when you're trying out a new service, so you type in your email and password. Click Sign in, no "Don't send me email" checkbox required. You get your verification email, and that's it.
 
 Then, a few days pass and you open up your email client only to see a mailbox with lots of spam mail from that site you signed up for. Sometimes it's a random newsletter, sometimes it's notifications about some random crap, or something you clicked on by accident and now you keep getting "helpful" reminders about. (*cough cough* Microsoft Rewards *cough*).

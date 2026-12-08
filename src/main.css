@@ -16,8 +16,9 @@ body {
 }
 
 .post {
-    @apply underline text-blue-700 font-mono
+    @apply underline text-sky-700 font-mono
 }
+
 
 img {
     -webkit-user-select: none;

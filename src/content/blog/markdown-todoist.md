@@ -2,7 +2,6 @@
 layout: ../../layout/Post.astro
 title: 'Obsidian to Todoist: How I do my shopping list'
 pubDate: 2026-06-10 9:22:33 -0300
-author: 'Clue'
 ---
 
 Once a month, I have to go to the supermarket so I can get groceries and other things.

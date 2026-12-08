@@ -2,7 +2,6 @@
 layout: ../../layout/Post.astro
 title: 'Thoughts on Portfolios'
 pubDate: 2026-02-08 23:43:52 -0300
-author: 'Clue'
 ---
 
 There's a trend of people trying too hard with their portfolios. Shoving a bunch of animations, a vibe coded mess. You don't need to try too hard with portfolios. They only need to be readable.

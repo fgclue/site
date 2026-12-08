@@ -2,7 +2,6 @@
 layout: ../../layout/Post.astro
 title: 'Resources for WearOS tiles and protolayout'
 pubDate: 2026-06-07 12:53:09 -0300
-author: 'Clue'
 ---
 
 Recently, I have been developing WearOS apps. A common element of these apps is tiles: like small screens that do one or more actions.

@@ -2,8 +2,8 @@
 layout: ../../layout/Post.astro
 title: 'How I maintain my Arch Linux installation'
 pubDate: 2026-05-14 16:06:25 -0300
-author: 'Clue'
 ---
+
 This is a simple guide I have made for when I need to do some maintenance on my Arch Linux system. I have collected these commands from various sources and recommendations from various posts about Arch Linux system maintenance.
 
 These commands should help you keep your system up and running and also clean unused files and packages. Note that I use `opendoas` instead of `sudo`, so if you are using `sudo`, then replace `doas` with `sudo`. You will also need `pacman-contrib` for `paccache`

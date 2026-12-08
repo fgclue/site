@@ -30,12 +30,15 @@ article {
     pre {
         @apply m-4
     }
+    code:not(pre > code) {
+        @apply bg-gray-100 py-0.5 px-1 rounded-sm
+    }
     blockquote {
         @apply border-l-2 my-2 mx-2 px-4 py-1 border-neutral-800 text-neutral-800
     }
     
     a {
-        @apply underline text-blue-700
+        @apply underline text-sky-700
     }
 
     li::before {
@@ -46,6 +49,7 @@ article {
         padding-right: 4px;
         color: lightslategray;
     }
+
     li li {
         @apply pl-6;
     }
