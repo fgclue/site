@@ -21,6 +21,7 @@ export async function GET(context) {
       link: `/blog/${post.id}/`,
     })),
     customData: `
+      <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
       <language>en-us</language>
       <image>
         <url>${new URL("rss.png", context.site)}</url>
